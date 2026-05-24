@@ -1,0 +1,1159 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+.gitignore
+eslint.config.mjs
+next.config.ts
+package.json
+public/data/info.json
+public/favicon.ico
+public/file.svg
+public/globe.svg
+public/next.svg
+public/vercel.svg
+public/window.svg
+README.md
+src/components/PageWrapper.tsx
+src/components/QuestionComponents/index.tsx
+src/components/QuestionComponents/QuestionCheckbox.module.scss
+src/components/QuestionComponents/QuestionCheckbox.tsx
+src/components/QuestionComponents/QuestionInfo.tsx
+src/components/QuestionComponents/QuestionInput.module.scss
+src/components/QuestionComponents/QuestionInput.tsx
+src/components/QuestionComponents/QuestionParagraph.tsx
+src/components/QuestionComponents/QuestionRadio.module.scss
+src/components/QuestionComponents/QuestionRadio.tsx
+src/components/QuestionComponents/QuestionTextarea.module.scss
+src/components/QuestionComponents/QuestionTextarea.tsx
+src/components/QuestionComponents/QuestionTitle.tsx
+src/pages/_app.tsx
+src/pages/_document.tsx
+src/pages/about.tsx
+src/pages/api/answer.ts
+src/pages/api/hello.ts
+src/pages/fail.tsx
+src/pages/index.tsx
+src/pages/question/[id].tsx
+src/pages/success.tsx
+src/services/ajax.ts
+src/services/answer.ts
+src/services/question.ts
+src/styles/Common.module.scss
+src/styles/globals.css
+src/styles/Home.module.css
+src/styles/Question.module.scss
+tsconfig.json
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path=".gitignore">
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+</file>
+
+<file path="eslint.config.mjs">
+import { defineConfig, globalIgnores } from "eslint/config";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTs from "eslint-config-next/typescript";
+
+const eslintConfig = defineConfig([
+  ...nextVitals,
+  ...nextTs,
+  // Override default ignores of eslint-config-next.
+  globalIgnores([
+    // Default ignores of eslint-config-next:
+    ".next/**",
+    "out/**",
+    "build/**",
+    "next-env.d.ts",
+  ]),
+]);
+
+export default eslintConfig;
+</file>
+
+<file path="next.config.ts">
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  /* config options here */
+  reactStrictMode: true,
+};
+
+export default nextConfig;
+</file>
+
+<file path="package.json">
+{
+  "name": "wenjuan-client",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "next": "16.0.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "sass": "^1.94.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.4",
+    "typescript": "^5"
+  }
+}
+</file>
+
+<file path="public/data/info.json">
+{
+  "name": "mouyu002"
+}
+</file>
+
+<file path="public/file.svg">
+<svg fill="none" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M14.5 13.5V5.41a1 1 0 0 0-.3-.7L9.8.29A1 1 0 0 0 9.08 0H1.5v13.5A2.5 2.5 0 0 0 4 16h8a2.5 2.5 0 0 0 2.5-2.5m-1.5 0v-7H8v-5H3v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1M9.5 5V2.12L12.38 5zM5.13 5h-.62v1.25h2.12V5zm-.62 3h7.12v1.25H4.5zm.62 3h-.62v1.25h7.12V11z" clip-rule="evenodd" fill="#666" fill-rule="evenodd"/></svg>
+</file>
+
+<file path="public/globe.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><g clip-path="url(#a)"><path fill-rule="evenodd" clip-rule="evenodd" d="M10.27 14.1a6.5 6.5 0 0 0 3.67-3.45q-1.24.21-2.7.34-.31 1.83-.97 3.1M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.48-1.52a7 7 0 0 1-.96 0H7.5a4 4 0 0 1-.84-1.32q-.38-.89-.63-2.08a40 40 0 0 0 3.92 0q-.25 1.2-.63 2.08a4 4 0 0 1-.84 1.31zm2.94-4.76q1.66-.15 2.95-.43a7 7 0 0 0 0-2.58q-1.3-.27-2.95-.43a18 18 0 0 1 0 3.44m-1.27-3.54a17 17 0 0 1 0 3.64 39 39 0 0 1-4.3 0 17 17 0 0 1 0-3.64 39 39 0 0 1 4.3 0m1.1-1.17q1.45.13 2.69.34a6.5 6.5 0 0 0-3.67-3.44q.65 1.26.98 3.1M8.48 1.5l.01.02q.41.37.84 1.31.38.89.63 2.08a40 40 0 0 0-3.92 0q.25-1.2.63-2.08a4 4 0 0 1 .85-1.32 7 7 0 0 1 .96 0m-2.75.4a6.5 6.5 0 0 0-3.67 3.44 29 29 0 0 1 2.7-.34q.31-1.83.97-3.1M4.58 6.28q-1.66.16-2.95.43a7 7 0 0 0 0 2.58q1.3.27 2.95.43a18 18 0 0 1 0-3.44m.17 4.71q-1.45-.12-2.69-.34a6.5 6.5 0 0 0 3.67 3.44q-.65-1.27-.98-3.1" fill="#666"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h16v16H0z"/></clipPath></defs></svg>
+</file>
+
+<file path="public/next.svg">
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 394 80"><path fill="#000" d="M262 0h68.5v12.7h-27.2v66.6h-13.6V12.7H262V0ZM149 0v12.7H94v20.4h44.3v12.6H94v21h55v12.6H80.5V0h68.7zm34.3 0h-17.8l63.8 79.4h17.9l-32-39.7 32-39.6h-17.9l-23 28.6-23-28.6zm18.3 56.7-9-11-27.1 33.7h17.8l18.3-22.7z"/><path fill="#000" d="M81 79.3 17 0H0v79.3h13.6V17l50.2 62.3H81Zm252.6-.4c-1 0-1.8-.4-2.5-1s-1.1-1.6-1.1-2.6.3-1.8 1-2.5 1.6-1 2.6-1 1.8.3 2.5 1a3.4 3.4 0 0 1 .6 4.3 3.7 3.7 0 0 1-3 1.8zm23.2-33.5h6v23.3c0 2.1-.4 4-1.3 5.5a9.1 9.1 0 0 1-3.8 3.5c-1.6.8-3.5 1.3-5.7 1.3-2 0-3.7-.4-5.3-1s-2.8-1.8-3.7-3.2c-.9-1.3-1.4-3-1.4-5h6c.1.8.3 1.6.7 2.2s1 1.2 1.6 1.5c.7.4 1.5.5 2.4.5 1 0 1.8-.2 2.4-.6a4 4 0 0 0 1.6-1.8c.3-.8.5-1.8.5-3V45.5zm30.9 9.1a4.4 4.4 0 0 0-2-3.3 7.5 7.5 0 0 0-4.3-1.1c-1.3 0-2.4.2-3.3.5-.9.4-1.6 1-2 1.6a3.5 3.5 0 0 0-.3 4c.3.5.7.9 1.3 1.2l1.8 1 2 .5 3.2.8c1.3.3 2.5.7 3.7 1.2a13 13 0 0 1 3.2 1.8 8.1 8.1 0 0 1 3 6.5c0 2-.5 3.7-1.5 5.1a10 10 0 0 1-4.4 3.5c-1.8.8-4.1 1.2-6.8 1.2-2.6 0-4.9-.4-6.8-1.2-2-.8-3.4-2-4.5-3.5a10 10 0 0 1-1.7-5.6h6a5 5 0 0 0 3.5 4.6c1 .4 2.2.6 3.4.6 1.3 0 2.5-.2 3.5-.6 1-.4 1.8-1 2.4-1.7a4 4 0 0 0 .8-2.4c0-.9-.2-1.6-.7-2.2a11 11 0 0 0-2.1-1.4l-3.2-1-3.8-1c-2.8-.7-5-1.7-6.6-3.2a7.2 7.2 0 0 1-2.4-5.7 8 8 0 0 1 1.7-5 10 10 0 0 1 4.3-3.5c2-.8 4-1.2 6.4-1.2 2.3 0 4.4.4 6.2 1.2 1.8.8 3.2 2 4.3 3.4 1 1.4 1.5 3 1.5 5h-5.8z"/></svg>
+</file>
+
+<file path="public/vercel.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1155 1000"><path d="m577.3 0 577.4 1000H0z" fill="#fff"/></svg>
+</file>
+
+<file path="public/window.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" clip-rule="evenodd" d="M1.5 2.5h13v10a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1zM0 1h16v11.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 0 12.5zm3.75 4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M7 4.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m1.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5" fill="#666"/></svg>
+</file>
+
+<file path="README.md">
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+
+## Getting Started
+
+First, run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+
+[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+
+The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+
+This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+</file>
+
+<file path="src/components/PageWrapper.tsx">
+import React, { FC, JSX } from "react";
+import Head from "next/head";
+import Script from "next/script";
+import styles from "@/styles/Common.module.scss";
+
+type PropsType = {
+  title: string;
+  desc?: string;
+  css?: string;
+  js?: string;
+  children: JSX.Element | JSX.Element[];
+};
+
+const PageWrapper: FC<PropsType> = (props: PropsType) => {
+  const { title, desc = "", css = "", js = "", children } = props;
+
+  return (
+    <>
+      <Head>
+        <title>{title}</title>
+        <meta name="description" content={desc} />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="/favicon.ico" />
+        <style>{css}</style>
+      </Head>
+      <main className={styles.container}>{children}</main>
+      <Script id="page-js">{js}</Script>
+    </>
+  );
+};
+
+export default PageWrapper;
+</file>
+
+<file path="src/components/QuestionComponents/index.tsx">
+import QuestionInput from "./QuestionInput";
+import QuestionRadio from "./QuestionRadio";
+import QuestionTitle from "./QuestionTitle";
+import QuestionParagraph from "./QuestionParagraph";
+import QuestionInfo from "./QuestionInfo";
+import QuestionTextarea from "./QuestionTextarea";
+import QuestionCheckbox from "./QuestionCheckbox";
+
+type ComponentInfoType = {
+  fe_id: string;
+  type: string;
+  // title: string
+  isHidden: string;
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  props: any;
+};
+
+export const getComponent = (comp: ComponentInfoType) => {
+  const { fe_id, type, isHidden, props = {} } = comp;
+
+  if (isHidden) return null;
+
+  if (type === "questionInput") {
+    return <QuestionInput fe_id={fe_id} props={props} />;
+  }
+
+  if (type === "questionRadio") {
+    return <QuestionRadio fe_id={fe_id} props={props} />;
+  }
+
+  if (type === "questionTitle") {
+    return <QuestionTitle {...props} />;
+  }
+
+  if (type === "questionParagraph") {
+    return <QuestionParagraph {...props} />;
+  }
+
+  if (type === "questionInfo") {
+    return <QuestionInfo {...props} />;
+  }
+
+  if (type === "questionTextarea") {
+    return <QuestionTextarea fe_id={fe_id} props={props} />;
+  }
+
+  if (type === "questionCheckbox") {
+    return <QuestionCheckbox fe_id={fe_id} props={props} />;
+  }
+
+  return null;
+};
+</file>
+
+<file path="src/components/QuestionComponents/QuestionCheckbox.module.scss">
+.list {
+  padding: 0;
+  list-style-type: none;
+}
+
+.verticalItem {
+  margin-bottom: 10px;
+}
+
+.horizontalItem {
+  display: inline-block;
+  margin-right: 10px;
+}
+</file>
+
+<file path="src/components/QuestionComponents/QuestionCheckbox.tsx">
+import React, { FC, useEffect, useState } from 'react'
+import styles from './QuestionCheckbox.module.scss'
+
+type PropsType = {
+  fe_id: string
+  props: {
+    title: string
+    isVertical?: boolean
+    list: Array<{
+      value: string
+      text: string
+      checked: boolean
+    }>
+  }
+}
+
+const QuestionCheckbox: FC<PropsType> = ({ fe_id, props }) => {
+  const { title, isVertical, list = [] } = props
+
+  const [selectedValues, setSelectedValues] = useState<string[]>([])
+
+  // 初始化时，判断默认选中
+  useEffect(() => {
+    list.forEach(item => {
+      const { value, checked } = item
+      if (checked) {
+        setSelectedValues(selectedValues => selectedValues.concat(value))
+      }
+    })
+  }, [list])
+
+  // 切换选中
+  function toggleChecked(value: string) {
+    if (selectedValues.includes(value)) {
+      // 已经被选中了，则取消选择
+      setSelectedValues(selectedValues => selectedValues.filter(v => v !== value))
+    } else {
+      // 未被选中，则增加选择
+      setSelectedValues(selectedValues.concat(value))
+    }
+  }
+
+  return <>
+    <p>{title}</p>
+
+    <input type="hidden" name={fe_id} value={selectedValues.toString()} />
+
+    <ul className={styles.list}>
+      {list.map(item => {
+        const { value, text, checked } = item
+
+        let className
+        if (isVertical) className = styles.verticalItem
+        else className = styles.horizontalItem
+
+        return <li key={value} className={className}>
+          <label>
+            <input 
+              type="checkbox" 
+              checked={selectedValues.includes(value)}
+              onChange={() => toggleChecked(value)}
+            />
+            {text}
+          </label>
+        </li>
+      })}
+    </ul>
+  </>
+}
+
+export default QuestionCheckbox
+</file>
+
+<file path="src/components/QuestionComponents/QuestionInfo.tsx">
+import React, { FC } from 'react'
+
+type PropsType = {
+  title: string
+  desc?: string
+}
+
+const QuestionInfo: FC<PropsType> = ({ title, desc }) => {
+  return <div style={{ textAlign: 'center' }}>
+    <h1>{title}</h1>
+    <p>{desc}</p>
+  </div>
+}
+
+export default QuestionInfo
+</file>
+
+<file path="src/components/QuestionComponents/QuestionInput.module.scss">
+.inputWrapper {
+  margin-bottom: 16px;
+  padding: 0 5px;
+
+  input {
+    width: 100%;
+    border: 1px solid #d8d8d8;
+    border-radius: 3px;
+    padding: 6px 12px;
+  }
+}
+</file>
+
+<file path="src/components/QuestionComponents/QuestionInput.tsx">
+import React, { FC } from 'react'
+import styles from './QuestionInput.module.scss'
+
+type PropsType = {
+  fe_id: string,
+  props: {
+    title: string
+    placeholder?: string
+  }
+}
+
+const QuestionInput: FC<PropsType> = ({ fe_id, props }) => {
+  const { title, placeholder = '' } = props
+
+  return <>
+    <p>{title}</p>
+    <div className={styles.inputWrapper}>
+      <input name={fe_id} placeholder={placeholder}/>
+    </div>
+  </>
+}
+
+export default QuestionInput
+</file>
+
+<file path="src/components/QuestionComponents/QuestionParagraph.tsx">
+import React, { FC, CSSProperties } from 'react'
+
+type PropsType = {
+  text: string
+  isCenter?: boolean
+}
+
+const Paragraph: FC<PropsType> = ({ text, isCenter }) => {
+  // 样式
+  const style: CSSProperties = {}
+  if (isCenter) style.textAlign = 'center'
+
+  // 换行
+  const textList = text.split('\n')
+
+  return <p>
+    {textList.map((t, index) => (
+      <span key={index}>
+        {index > 0 && <br />}
+        {t}
+      </span>
+    ))}
+  </p>
+}
+
+export default Paragraph
+</file>
+
+<file path="src/components/QuestionComponents/QuestionRadio.module.scss">
+.list {
+  padding: 0;
+  list-style-type: none;
+}
+
+.verticalItem {
+  margin-bottom: 10px;
+}
+
+.horizontalItem {
+  display: inline-block;
+  margin-right: 10px;
+}
+</file>
+
+<file path="src/components/QuestionComponents/QuestionRadio.tsx">
+import React, { FC } from 'react'
+import styles from './QuestionRadio.module.scss'
+
+type PropsType = {
+  fe_id: string
+  props: {
+    title: string
+    options: Array<{
+      value: string
+      text: string
+    }>
+    value: string
+    isVertical: boolean
+  }
+}
+
+const QuestionRadio: FC<PropsType> = ({ fe_id, props }) => {
+  const { title, options = [], value, isVertical } = props
+
+  return <>
+    <p>{title}</p>
+    <ul className={styles.list}>
+      {options.map(opt => {
+        const { value: val, text } = opt
+
+        // 判断竖向、横向
+        let liClassName = ''
+        if (isVertical) liClassName = styles.verticalItem
+        else liClassName = styles.horizontalItem
+
+        return <li key={val} className={liClassName}>
+          <label>
+            <input type="radio" name={fe_id} value={val} defaultChecked={val === value}/>
+            {text}
+          </label>
+        </li>
+      })}
+    </ul>
+  </>
+}
+
+export default QuestionRadio
+</file>
+
+<file path="src/components/QuestionComponents/QuestionTextarea.module.scss">
+.textAreaWrapper {
+  margin-bottom: 16px;
+  padding: 0 5px;
+
+  textarea {
+    width: 100%;
+    border: 1px solid #d8d8d8;
+    border-radius: 3px;
+    padding: 6px 12px;
+  }
+}
+</file>
+
+<file path="src/components/QuestionComponents/QuestionTextarea.tsx">
+import React, { FC } from 'react'
+import styles from './QuestionTextarea.module.scss'
+
+type PropsType = {
+  fe_id: string,
+  props: {
+    title: string
+    placeholder?: string
+  }
+}
+
+const QuestionTextarea: FC<PropsType> = ({ fe_id, props }) => {
+  const { title, placeholder = '' } = props
+
+  return <>
+    <p>{title}</p>
+    <div className={styles.textAreaWrapper}>
+      <textarea name={fe_id} placeholder={placeholder} rows={5}/>
+    </div>
+  </>
+}
+
+export default QuestionTextarea
+</file>
+
+<file path="src/components/QuestionComponents/QuestionTitle.tsx">
+import React, { FC, CSSProperties } from 'react'
+
+type PropsType = {
+  // 不需要 fe_id
+  text: string
+  level: number
+  isCenter?: boolean
+}
+
+const QuestionTitle: FC<PropsType> = ({ text, level, isCenter }) => {
+  // 样式
+  const style: CSSProperties = {}
+  if (isCenter) style.textAlign = 'center'
+
+  if (level === 1) return <h1 style={style}>{text}</h1>
+  if (level === 2) return <h2 style={style}>{text}</h2>
+  if (level === 3) return <h3 style={style}>{text}</h3>
+
+  return null
+}
+
+export default QuestionTitle
+</file>
+
+<file path="src/pages/_app.tsx">
+import "@/styles/globals.css";
+import type { AppProps } from "next/app";
+
+export default function App({ Component, pageProps }: AppProps) {
+  return <Component {...pageProps} />;
+}
+</file>
+
+<file path="src/pages/_document.tsx">
+import { Html, Head, Main, NextScript } from "next/document";
+
+export default function Document() {
+  return (
+    <Html lang="en">
+      <Head />
+      <body>
+        <Main />
+        <NextScript />
+      </body>
+    </Html>
+  );
+}
+</file>
+
+<file path="src/pages/about.tsx">
+import Head from 'next/head'
+
+type PropsType = {
+  info: string
+}
+
+export default function About(props: PropsType) {
+  return <>
+      <Head>
+        <title>Next.js About</title>
+        <meta name="description" content="about page" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="/favicon.ico" />
+      </Head>
+      <main>
+        <h1>About page</h1>
+        <p>{props.info}</p>
+      </main>
+  </>
+}
+
+// export async function getStaticProps() {
+//   // 可以 await 异步请求
+
+//   console.log('只在 build 构建时执行...') // 线上环境下，每次请求（刷新）不会再执行
+
+//   return {
+//     props: {
+//       info: '请求来的数据 hello world'
+//     }
+//   }
+// }
+
+export async function getServerSideProps() {
+  // 可以 await 异步请求
+
+  console.log('每次请求都会执行...')
+
+  return {
+    props: {
+      info: '请求来的数据 100'
+    }
+  }
+}
+</file>
+
+<file path="src/pages/api/answer.ts">
+import type { NextApiRequest, NextApiResponse } from "next";
+import { postAnswer } from "@/services/answer";
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+function genAnswerInfo(reqBody: any) {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const answerList: any[] = [];
+
+  Object.keys(reqBody).forEach((key) => {
+    if (key === "questionId") return;
+    answerList.push({
+      componentId: key,
+      value: reqBody[key],
+    });
+  });
+
+  return {
+    questionId: reqBody.questionId || "",
+    answerList,
+  };
+}
+
+export default async function handler(
+  req: NextApiRequest,
+  res: NextApiResponse
+) {
+  if (req.method !== "POST") {
+    // 不是 post 则返回错误
+    res.status(200).json({ errno: -1, msg: "Method 错误" });
+  }
+
+  // 获取并格式化表单数据
+  const answerInfo = genAnswerInfo(req.body);
+
+  console.log("answerInfo", answerInfo);
+
+  try {
+    // 提交到服务端 Mock
+    const resData = await postAnswer(answerInfo);
+    if (resData.errno === 0) {
+      // 如果提交成功了
+      res.redirect("/success");
+    } else {
+      // 提交失败了
+      res.redirect("/fail");
+    }
+  } catch (err) {
+    res.redirect("/fail");
+  }
+
+  // res.status(200).json({ errno: 0 })
+}
+</file>
+
+<file path="src/pages/api/hello.ts">
+// Next.js API route support: https://nextjs.org/docs/api-routes/introduction
+import type { NextApiRequest, NextApiResponse } from "next";
+
+type Data = {
+  name: string;
+};
+
+export default function handler(
+  req: NextApiRequest,
+  res: NextApiResponse<Data>,
+) {
+  res.status(200).json({ name: "John Doe" });
+}
+</file>
+
+<file path="src/pages/fail.tsx">
+import PageWrapper from '@/components/PageWrapper'
+
+export default function Fail() {
+  return <PageWrapper title="提交失败">
+    <h1>失败</h1>
+    <p>问卷提交失败</p>
+  </PageWrapper>
+}
+</file>
+
+<file path="src/pages/index.tsx">
+import Head from "next/head";
+import Image from "next/image";
+import { Inter } from "next/font/google";
+import styles from "@/styles/Home.module.css";
+
+const inter = Inter({ subsets: ["latin"] });
+
+export default function Home() {
+  return (
+    <>
+      <Head>
+        <title>Next.js demo</title>
+        <meta name="description" content="Generated by create next app" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="/favicon.ico" />
+      </Head>
+      <main className={styles.main}>
+        <div className={styles.description}>
+          <p>
+            Get started by editing&nbsp;
+            <code className={styles.code}>src/pages/index.tsx</code>
+          </p>
+          <div>
+            <a
+              href="https://vercel.com?utm_source=create-next-app&utm_medium=default-template&utm_campaign=create-next-app"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              By{" "}
+              <Image
+                src="/vercel.svg"
+                alt="Vercel Logo"
+                className={styles.vercelLogo}
+                width={100}
+                height={24}
+                priority
+              />
+            </a>
+          </div>
+        </div>
+
+        <div className={styles.center}>
+          <Image
+            className={styles.logo}
+            src="/next.svg"
+            alt="Next.js Logo"
+            width={180}
+            height={37}
+            priority
+          />
+          <div className={styles.thirteen}>
+            <Image
+              src="/thirteen.svg"
+              alt="13"
+              width={40}
+              height={31}
+              priority
+            />
+          </div>
+        </div>
+
+        <div className={styles.grid}>
+          <a
+            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=default-template&utm_campaign=create-next-app"
+            className={styles.card}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <h2 className={inter.className}>
+              Docs <span>-&gt;</span>
+            </h2>
+            <p className={inter.className}>
+              Find in-depth information about Next.js features and&nbsp;API.
+            </p>
+          </a>
+
+          <a
+            href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=default-template&utm_campaign=create-next-app"
+            className={styles.card}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <h2 className={inter.className}>
+              Learn <span>-&gt;</span>
+            </h2>
+            <p className={inter.className}>
+              Learn about Next.js in an interactive course with&nbsp;quizzes!
+            </p>
+          </a>
+
+          <a
+            href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=default-template&utm_campaign=create-next-app"
+            className={styles.card}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <h2 className={inter.className}>
+              Templates <span>-&gt;</span>
+            </h2>
+            <p className={inter.className}>
+              Discover and deploy boilerplate example Next.js&nbsp;projects.
+            </p>
+          </a>
+
+          <a
+            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=default-template&utm_campaign=create-next-app"
+            className={styles.card}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <h2 className={inter.className}>
+              Deploy <span>-&gt;</span>
+            </h2>
+            <p className={inter.className}>
+              Instantly deploy your Next.js site to a shareable URL
+              with&nbsp;Vercel.
+            </p>
+          </a>
+        </div>
+      </main>
+    </>
+  );
+}
+</file>
+
+<file path="src/pages/question/[id].tsx">
+import PageWrapper from "@/components/PageWrapper";
+import { getQuestionById } from "@/services/question";
+import { getComponent } from "@/components/QuestionComponents";
+import styles from "@/styles/Question.module.scss";
+
+type PropsType = {
+  errno: number;
+  data?: {
+    id: string;
+    title: string;
+    desc?: string;
+    js?: string;
+    css?: string;
+    isPublished: boolean;
+    isDeleted: boolean;
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    componentList: Array<any>;
+  };
+  msg?: string;
+};
+
+export default function Question(props: PropsType) {
+  const { errno, data, msg = "" } = props;
+
+  // 数据错误
+  if (errno !== 0) {
+    return (
+      <PageWrapper title="错误">
+        <h1>错误</h1>
+        <p>{msg}</p>
+      </PageWrapper>
+    );
+  }
+
+  const {
+    id,
+    title = "",
+    desc = "",
+    isDeleted,
+    isPublished,
+    componentList = [],
+  } = data || {};
+
+  // 已经被删除的，提示错误
+  if (isDeleted) {
+    return (
+      <PageWrapper title={title} desc={desc}>
+        <h1>{title}</h1>
+        <p>该问卷已经被删除</p>
+      </PageWrapper>
+    );
+  }
+
+  // 尚未发布的，提示错误
+  if (!isPublished) {
+    return (
+      <PageWrapper title={title} desc={desc}>
+        <h1>{title}</h1>
+        <p>该问卷尚未发布</p>
+      </PageWrapper>
+    );
+  }
+
+  // 遍历组件
+  const ComponentListElem = (
+    <>
+      {componentList.map((c) => {
+        const ComponentElem = getComponent(c);
+        return (
+          <div key={c.fe_id} className={styles.componentWrapper}>
+            {ComponentElem}
+          </div>
+        );
+      })}
+    </>
+  );
+
+  return (
+    <PageWrapper title={title} desc={desc}>
+      <form method="post" action="/api/answer">
+        <input type="hidden" name="questionId" value={id} />
+
+        {ComponentListElem}
+
+        <div className={styles.submitBtnContainer}>
+          {/* <input type="submit" value="提交"/> */}
+          <button type="submit">提交</button>
+        </div>
+      </form>
+    </PageWrapper>
+  );
+}
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export async function getServerSideProps(context: any) {
+  const { id = "" } = context.params;
+
+  // 根据 id 获取问卷数据
+  const data = await getQuestionById(id);
+
+  return {
+    props: data,
+  };
+}
+</file>
+
+<file path="src/pages/success.tsx">
+import PageWrapper from '@/components/PageWrapper'
+
+export default function Success() {
+  return <PageWrapper title="提交成功">
+    <h1>成功</h1>
+    <p>问卷提交成功</p>
+  </PageWrapper>
+}
+</file>
+
+<file path="src/services/ajax.ts">
+const HOST = "http://localhost:3001"; // Mock 的 host
+
+export async function get(url: string) {
+  const res = await fetch(`${HOST}${url}`);
+  const data = res.json();
+  return data;
+}
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export async function post(url: string, body: any) {
+  const res = await fetch(`${HOST}${url}`, {
+    method: "post",
+    body: JSON.stringify(body),
+  });
+  const data = res.json();
+  return data;
+}
+</file>
+
+<file path="src/services/answer.ts">
+import { post } from "./ajax";
+
+// 提交答卷
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export async function postAnswer(answerInfo: any) {
+  const url = "/api/answer";
+  const data = await post(url, answerInfo);
+  return data;
+}
+</file>
+
+<file path="src/services/question.ts">
+import { get } from './ajax'
+
+export async function getQuestionById(id: string) {
+  const url = `/api/question/${id}` // Mock 或服务端
+  const data = await get(url)
+  return data
+}
+</file>
+
+<file path="src/styles/Common.module.scss">
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+}
+</file>
+
+<file path="src/styles/globals.css">
+
+</file>
+
+<file path="src/styles/Home.module.css">
+
+</file>
+
+<file path="src/styles/Question.module.scss">
+.componentWrapper {
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.submitBtnContainer {
+  text-align: center;
+  margin: 16px;
+
+  button {
+    color: #fff;
+    background-color: #1677ff;
+    border: 1px solid transparent;
+    padding: 4px 15px;
+    border-radius: 3px;
+  }
+}
+</file>
+
+<file path="tsconfig.json">
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": ["node_modules"]
+}
+</file>
+
+</files>

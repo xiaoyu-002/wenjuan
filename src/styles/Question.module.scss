@@ -1,0 +1,42 @@
+.componentWrapper {
+  margin-bottom: 24px;
+  padding: 20px 24px;
+  border-radius: 8px;
+  background-color: #fafbfc; /* 极浅的底色区分题目区域 */
+  border: 1px solid transparent;
+  transition: all 0.3s ease; /* 增加悬浮动画 */
+
+  &:hover {
+    background-color: #ffffff;
+    border-color: #e8ecf2;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03); /* 鼠标移入时微微浮起 */
+  }
+}
+
+.submitBtnContainer {
+  text-align: center;
+  margin-top: 40px;
+
+  button {
+    width: 100%; /* 按钮通栏显示，更有冲击力 */
+    color: #fff;
+    background: linear-gradient(135deg, #1677ff 0%, #4096ff 100%); /* 渐变色 */
+    border: none;
+    padding: 14px 0;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 24px; /* 胶囊圆角 */
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(22, 119, 255, 0.3);
+    transition: all 0.3s ease;
+
+    &:hover {
+      box-shadow: 0 6px 16px rgba(22, 119, 255, 0.4);
+      transform: translateY(-2px); /* 点击浮动反馈 */
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+}

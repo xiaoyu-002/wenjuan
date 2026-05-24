@@ -1,0 +1,19 @@
+.container {
+  max-width: 600px; /* 稍微加宽一点，视野更大气 */
+  margin: 40px auto; /* 上下留白 */
+  background-color: #ffffff; /* 纯白卡片 */
+  border-radius: 12px; /* 大圆角 */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05); /* 极其柔和的弥散阴影 */
+  padding: 40px 30px; /* 增加内部呼吸感 */
+  min-height: calc(100vh - 80px);
+}
+
+/* 移动端适配：屏幕变小时取消圆角和外边距，铺满屏幕 */
+@media (max-width: 600px) {
+  .container {
+    margin: 0 auto;
+    border-radius: 0;
+    box-shadow: none;
+    min-height: 100vh;
+  }
+}

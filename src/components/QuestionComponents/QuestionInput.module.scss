@@ -1,0 +1,28 @@
+.inputWrapper {
+  margin-top: 12px; /* 增加标题和输入框的间距 */
+
+  input {
+    width: 100%;
+    border: 1px solid #d9d9d9;
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+
+    &:hover {
+      border-color: #40a9ff;
+    }
+
+    &:focus {
+      outline: none;
+      border-color: #1677ff;
+      box-shadow: 0 0 0 3px rgba(22, 119, 255, 0.15); /* 现代 UI 必备的 Focus Ring */
+    }
+
+    &::placeholder {
+      color: #bfbfbf;
+    }
+  }
+}
